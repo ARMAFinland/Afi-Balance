@@ -80,6 +80,10 @@ parameters = [
 [hemtt.release]
 folder = "afi_balance"
 
+[hemtt.publish]
+description = "workshop/description.md"
+changelog = "workshop/CHANGELOG.md" # HEMTT's parser can't match four-part versions (x.x.x.0)
+
 
 [hemtt.launch.server]
 extends = "base"
