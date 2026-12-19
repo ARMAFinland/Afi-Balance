@@ -3,6 +3,8 @@
 
 #include "script_version.hpp"
 
+// Keep BUILD outside script_version.hpp so HEMTT reads a three-part version.
+#define BUILD 0
 #define VERSION MAJOR.MINOR
 #define VERSION_AR MAJOR,MINOR,PATCH,BUILD
 
