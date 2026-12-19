@@ -58,6 +58,8 @@ workshop = [
     "893346105", # BAF units
     "893328083", # BAF Equipment
     "1200127537", # BWA Workshop ID
+    "3130574010", # MMM RUS
+    "3130563778", # MMM SOV
 ]
 
 parameters = [

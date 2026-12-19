@@ -1,0 +1,78 @@
+// Redefines values for 14 ammo class(es). This is auto exported config
+
+// [["MMM_mag_545x39_6L2301_7BT4","MMM_mag_545x39_6L2301_7N10","MMM_mag_545x39_6L2301_7N22","MMM_mag_545x39_6L2301_7N24","MMM_mag_545x39_6L2301_7N39","MMM_mag_545x39_6L2301_7N40","MMM_mag_545x39_6L2301_7N6","MMM_mag_545x39_6L2301_7N6M","MMM_mag_545x39_6L2301_7T3","MMM_mag_545x39_6L2301_7T3M","MMM_mag_545x39_6L2301_7U1","MMM_mag_545x39_6L2301_FMJ","MMM_mag_545x39_6L2301_HP","MMM_mag_545x39_6L2301_PRS","MMM_mag_545x39_6L2601_7BT4","MMM_mag_545x39_6L2601_7N10","MMM_mag_545x39_6L2601_7N22","MMM_mag_545x39_6L2601_7N24","MMM_mag_545x39_6L2601_7N39","MMM_mag_545x39_6L2601_7N40","MMM_mag_545x39_6L2601_7N6","MMM_mag_545x39_6L2601_7N6M","MMM_mag_545x39_6L2601_7T3","MMM_mag_545x39_6L2601_7T3M","MMM_mag_545x39_6L2601_7U1","MMM_mag_545x39_6L2601_FMJ","MMM_mag_545x39_6L2601_HP","MMM_mag_545x39_6L2601_PRS"]] call afibalance_common_fnc_getAmmo;
+// requiredAddons[] = {"MMM_SOV_Ammo"};
+// Excluded inputs: none
+class CfgAmmo {
+    class B_556x45_Ball;
+
+    // Used by magazines: MMM_mag_545x39_6L18_7N6, MMM_mag_545x39_6L20_7N6, MMM_mag_545x39_6L23_Plum_7N6, MMM_mag_545x39_6L23_SideSide_7N6, MMM_mag_545x39_6L23_Plastic_7N6, MMM_mag_545x39_6L23_UpDown_7N6, MMM_mag_545x39_6L26_7N6, MMM_mag_545x39_6L2301_7N6, MMM_mag_545x39_6L2601_7N6
+    class MMM_ammo_545x39_7N6: B_556x45_Ball {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7N6M, MMM_mag_545x39_6L20_7N6M, MMM_mag_545x39_6L23_Plum_7N6M, MMM_mag_545x39_6L23_SideSide_7N6M, MMM_mag_545x39_6L23_Plastic_7N6M, MMM_mag_545x39_6L23_UpDown_7N6M, MMM_mag_545x39_6L26_7N6M, MMM_mag_545x39_6L2301_7N6M, MMM_mag_545x39_6L2601_7N6M
+    class MMM_ammo_545x39_7N6M: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7T3, MMM_mag_545x39_6L20_7T3, MMM_mag_545x39_6L23_Plum_7T3, MMM_mag_545x39_6L23_SideSide_7T3, MMM_mag_545x39_6L23_Plastic_7T3, MMM_mag_545x39_6L23_UpDown_7T3, MMM_mag_545x39_6L26_7T3, MMM_mag_545x39_6L2301_7T3, MMM_mag_545x39_6L2601_7T3
+    class MMM_ammo_545x39_7T3: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7T3M, MMM_mag_545x39_6L20_7T3M, MMM_mag_545x39_6L23_Plum_7T3M, MMM_mag_545x39_6L23_SideSide_7T3M, MMM_mag_545x39_6L23_Plastic_7T3M, MMM_mag_545x39_6L23_UpDown_7T3M, MMM_mag_545x39_6L26_7T3M, MMM_mag_545x39_6L2301_7T3M, MMM_mag_545x39_6L2601_7T3M
+    class MMM_ammo_545x39_7T3M: MMM_ammo_545x39_7N6M {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7U1, MMM_mag_545x39_6L20_7U1, MMM_mag_545x39_6L23_Plum_7U1, MMM_mag_545x39_6L23_SideSide_7U1, MMM_mag_545x39_6L23_Plastic_7U1, MMM_mag_545x39_6L23_UpDown_7U1, MMM_mag_545x39_6L26_7U1, MMM_mag_545x39_6L2301_7U1, MMM_mag_545x39_6L2601_7U1
+    class MMM_ammo_545x39_7U1: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_FMJ, MMM_mag_545x39_6L20_FMJ, MMM_mag_545x39_6L23_Plum_FMJ, MMM_mag_545x39_6L23_SideSide_FMJ, MMM_mag_545x39_6L23_Plastic_FMJ, MMM_mag_545x39_6L23_UpDown_FMJ, MMM_mag_545x39_6L26_FMJ, MMM_mag_545x39_6L2301_FMJ, MMM_mag_545x39_6L2601_FMJ
+    class MMM_ammo_545x39_FMJ: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_HP, MMM_mag_545x39_6L20_HP, MMM_mag_545x39_6L23_Plum_HP, MMM_mag_545x39_6L23_SideSide_HP, MMM_mag_545x39_6L23_Plastic_HP, MMM_mag_545x39_6L23_UpDown_HP, MMM_mag_545x39_6L26_HP, MMM_mag_545x39_6L2301_HP, MMM_mag_545x39_6L2601_HP
+    class MMM_ammo_545x39_HP: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_PRS, MMM_mag_545x39_6L20_PRS, MMM_mag_545x39_6L23_Plum_PRS, MMM_mag_545x39_6L23_SideSide_PRS, MMM_mag_545x39_6L23_Plastic_PRS, MMM_mag_545x39_6L23_UpDown_PRS, MMM_mag_545x39_6L26_PRS, MMM_mag_545x39_6L2301_PRS, MMM_mag_545x39_6L2601_PRS
+    class MMM_ammo_545x39_PRS: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7N10, MMM_mag_545x39_6L20_7N10, MMM_mag_545x39_6L23_Plum_7N10, MMM_mag_545x39_6L23_SideSide_7N10, MMM_mag_545x39_6L23_Plastic_7N10, MMM_mag_545x39_6L23_UpDown_7N10, MMM_mag_545x39_6L26_7N10, MMM_mag_545x39_6L2301_7N10, MMM_mag_545x39_6L2601_7N10
+    class MMM_ammo_545x39_7N10: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7N22, MMM_mag_545x39_6L20_7N22, MMM_mag_545x39_6L23_Plum_7N22, MMM_mag_545x39_6L23_SideSide_7N22, MMM_mag_545x39_6L23_Plastic_7N22, MMM_mag_545x39_6L23_UpDown_7N22, MMM_mag_545x39_6L26_7N22, MMM_mag_545x39_6L2301_7N22, MMM_mag_545x39_6L2601_7N22
+    class MMM_ammo_545x39_7N22: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7N24, MMM_mag_545x39_6L20_7N24, MMM_mag_545x39_6L23_Plum_7N24, MMM_mag_545x39_6L23_SideSide_7N24, MMM_mag_545x39_6L23_Plastic_7N24, MMM_mag_545x39_6L23_UpDown_7N24, MMM_mag_545x39_6L26_7N24, MMM_mag_545x39_6L2301_7N24, MMM_mag_545x39_6L2601_7N24
+    class MMM_ammo_545x39_7N24: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7N39, MMM_mag_545x39_6L20_7N39, MMM_mag_545x39_6L23_Plum_7N39, MMM_mag_545x39_6L23_SideSide_7N39, MMM_mag_545x39_6L23_Plastic_7N39, MMM_mag_545x39_6L23_UpDown_7N39, MMM_mag_545x39_6L26_7N39, MMM_mag_545x39_6L2301_7N39, MMM_mag_545x39_6L2601_7N39
+    class MMM_ammo_545x39_7N39: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7N40, MMM_mag_545x39_6L20_7N40, MMM_mag_545x39_6L23_Plum_7N40, MMM_mag_545x39_6L23_SideSide_7N40, MMM_mag_545x39_6L23_Plastic_7N40, MMM_mag_545x39_6L23_UpDown_7N40, MMM_mag_545x39_6L26_7N40, MMM_mag_545x39_6L2301_7N40, MMM_mag_545x39_6L2601_7N40
+    class MMM_ammo_545x39_7N40: MMM_ammo_545x39_7N6 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+
+    // Used by magazines: MMM_mag_545x39_6L18_7BT4, MMM_mag_545x39_6L20_7BT4, MMM_mag_545x39_6L23_Plum_7BT4, MMM_mag_545x39_6L23_SideSide_7BT4, MMM_mag_545x39_6L23_Plastic_7BT4, MMM_mag_545x39_6L23_UpDown_7BT4, MMM_mag_545x39_6L26_7BT4, MMM_mag_545x39_6L2301_7BT4, MMM_mag_545x39_6L2601_7BT4
+    class MMM_ammo_545x39_7BT4: MMM_ammo_545x39_7N10 {
+        _UNIVERSAL_AMMO_DAMAGES_
+    };
+};
